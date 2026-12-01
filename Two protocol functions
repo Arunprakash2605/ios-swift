@@ -1,0 +1,23 @@
+protocol Animal {
+    func sound()
+}
+
+class Dog: Animal {
+
+    func sound() {
+        print("Dog barks")
+    }
+}
+
+class Cat: Animal {
+
+    func sound() {
+        print("Cat meows")
+    }
+}
+
+let dog = Dog()
+let cat = Cat()
+
+dog.sound()
+cat.sound()
