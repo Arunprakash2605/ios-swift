@@ -1,0 +1,16 @@
+protocol Employee {
+
+    var name: String { get }
+    var salary: Int { get }
+}
+
+class Developer: Employee {
+
+    var name = "A"
+    var salary = 500
+}
+
+let developer = Developer()
+
+print(developer.name)
+print(developer.salary)
