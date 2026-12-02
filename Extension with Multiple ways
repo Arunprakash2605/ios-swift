@@ -1,0 +1,20 @@
+extension String {
+
+    func makeUppercase() -> String {
+        return self.uppercased()
+    }
+
+    func makeLowercase() -> String {
+        return self.lowercased()
+    }
+
+    func getLength() -> Int {
+        return self.count
+    }
+}
+
+let name = "Swift Programming"
+
+print(name.makeUppercase())
+print(name.makeLowercase())
+print(name.getLength())
