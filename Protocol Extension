@@ -1,0 +1,23 @@
+protocol Vehicle {
+
+    func start()
+}
+
+extension Vehicle {
+
+    func start() {
+        print("Vehicle started")
+    }
+}
+
+class Car: Vehicle {
+}
+
+class Bike: Vehicle {
+}
+
+let car = Car()
+let bike = Bike()
+
+car.start()
+bike.start()
