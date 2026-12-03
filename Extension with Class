@@ -1,0 +1,12 @@
+class Employee {
+    var name = "Kumar"
+}
+
+extension Employee {
+    func displayName() {
+        print("Employee name: \(name)")
+    }
+}
+
+let employee = Employee()
+employee.displayName()
